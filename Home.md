@@ -1,3 +1,5 @@
 Metaprogramming
 
-[Macros At Work](https://github.com/JuliaPraxis/Metaprogramming/wiki/Macros-At-Work)
+* [Macros At Work](https://github.com/JuliaPraxis/Metaprogramming/wiki/Macros-At-Work)
+* 
+* [Generated Functions](https://github.com/JuliaPraxis/Metaprogramming/wiki/Generated-Functions)
